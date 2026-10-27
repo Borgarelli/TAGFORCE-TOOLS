@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled C objects
+*.o
+*.a
+*.so
+
+# Caches and logs
+cache/
+*.log
+
+# Large Game Asset Dumps & Binaries (>100MB limit on GitHub)
+re/bin/
+*.cip
+*.iso
+*.ISO
+*.cso
+*.pbp
+*.PBP
+
+# Ghidra project database directories (contains multi-MB/GB DBs)
+*.rep/
+*.gpr
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

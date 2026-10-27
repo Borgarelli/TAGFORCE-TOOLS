@@ -1,0 +1,180 @@
+0x471b70 lista    n=  19 st= 2 usuários=1 | - | Dimensionhole, Interdimensional Matter Transporter, Strike Ninja, Destiny HERO - Doom Lord
+0x471b98 lista    n=  85 st= 2 usuários=1 | - | Lightforce Sword, Graverobber, Twin-Headed Behemoth, Dark Necrofear
+0x471cd8 lista    n=  57 st= 2 usuários=1 | - | Razion, the Timelord, Tzaphion, the Timelord, Zadion, the Timelord, Camion, the Timelord
+0x471d74 lista    n=  67 st= 2 usuários=3 | - | Arcana Force XII - The Hanged Man, Arcana Force VIII - The Strength, Hourglass of Courage, Maju Garzett
+0x471dfc lista    n= 270 st= 2 usuários=3 | - | Cat Girl Magician, Tomato King, Dark Tuner Dark Goddess Witaka, Efflorescent Knight
+0x47203c lista    n=  16 st= 2 usuários=2 | - | Hayabusa Knight, Mataza the Zapper, Twinheaded Beast, Master Monk
+0x47205c lista    n=  13 st= 2 usuários=1 | - | Asura Priest, Berserk Dragon, Elemental HERO Wildedge, Chimeratech Overdragon
+0x4720dc lista    n=  33 st= 2 usuários=1 | tipo=0x21 26/32 | Plasma Warrior Eitom, Mystic Lamp, Leghul, Ooguchi
+0x472120 lista    n=  59 st= 2 usuários=1 | - | Satellite Laser Balsam, Airknight Parshath, Mad Sword Beast, Spear Dragon
+0x47261c registro n=  23 st= 4 usuários=1 | tipo=0x800021 23/23 | CXyz Dark Fairy Cheer Girl, Number C105: Battlin' Boxer Comet Cestus, Number C39: Utopia Ray V, Number C39: Utopia Ray Victory
+0x4726b0 lista    n=  36 st= 2 usuários=1 | - | Gold Coins for Cats, Antidote Nurse, Ferocious Flora, Kiteroid
+0x4726f8 lista    n=  52 st= 2 usuários=1 | - | T.G. Metal Skeleton, Dimension Equilibrium, Tuning Collapse, Dark Matter
+0x472760 lista    n= 142 st= 2 usuários=1 | - | Antidote Nurse, Dark Spiral Force, Neos Spiral Force, Cut Jewel
+0x47287c lista    n=  67 st= 2 usuários=1 | - | Sumo King Dog, Wisel Top 3, Maryokutai, Gravekeeper's Watcher
+0x47296c lista    n=  26 st= 2 usuários=1 | - | Solemn Judgment, Horn of Heaven, Royal Oppression, The Selection
+0x4729a0 registro n=  43 st= 4 usuários=1 | - | Morphing Jar, Hiro's Shadow Scout, Graceful Charity, Card Destruction
+0x472a4c lista    n=  63 st= 2 usuários=1 | - | Imitation, Final Penalty, Reflect Bounder, Giant Germ
+0x472adc lista    n=  81 st= 2 usuários=1 | - | Arcana Force VIII - The Strength, Scab Scar Knight, Dark Psycho Eye, Mushroom Man #2
+0x472c0c lista    n= 128 st= 2 usuários=1 | - | Ojamandala, Fog Castle, Amphibian Angel - Frog-Hael, Mask of Darkness
+0x472fb4 lista    n=  20 st= 2 usuários=1 | - | Frozen Fitzgerald, Hundred Eyes Dragon, Underground Arachnid, Zeman the Ape King
+0x473108 registro n=  17 st=12 usuários=1 | tipo=0x20004 13/14 | The Rival's Name, Embodiment of Apophis, Metal Reflect Slime, Zoma the Spirit
+0x4731d4 registro n= 232 st= 4 usuários=1 | - | Cat Girl Magician, Antidote Nurse, Southern Stars, Tomato King
+0x473640 registro n=  75 st= 4 usuários=3 | - | Mystical Elf, Greed Quasar, LV Tuning, Silent Strider
+0x4744e8 lista    n=   6 st= 2 usuários=1 | raça=Dragon 4/5; atrib=DARK 5/5; set=0x23 5/5; tipo=0x2000021 5/5 | Malefic Blue-Eyes White Dragon, Malefic Stardust Dragon, Malefic Red-Eyes B. Dragon, Malefic Cyber End Dragon
+0x47480c lista    n=  36 st= 2 usuários=1 | - | Hook the Hidden Knight, Black Stego, 7055, Decoy Dragon
+0x474854 lista    n=  26 st= 2 usuários=1 | - | Fire Lily, Dark Diviner, Jirai Gumo, Gravekeeper's Assailant
+0x474af8 registro n= 304 st= 4 usuários=1 | - | Infinite Machine Ain Soph, Infinite Light Ain Soph Ohr, Dogking, Armored White Bear
+0x474fb8 lista    n=  63 st= 2 usuários=1 | - | Sangan, Axe of Despair, Black Pendant, Horn of Light
+0x475038 lista    n= 123 st= 2 usuários=1 | tipo=0x21 102/121 | Stray Cat, Frozen Fitzgerald, Dark Archtype, The Unhappy Maiden
+0x475328 lista    n=  48 st= 2 usuários=1 | raça=0 40/46; atrib=0 40/46 | Cursed Prison, Amplifier, Premature Burial, Call of the Haunted
+0x47552c lista    n=  45 st= 2 usuários=1 | - | Beast Burial Ritual, Last Will, Return of the Doomed, Dimensionhole
+0x475588 lista    n=  72 st= 2 usuários=1 | - | Gate Defender, Ameba, Griggle, Card of Safe Return
+0x475824 lista    n=   3 st= 2 usuários=1 | - | Question, Evil HERO Infernal Gainer, Masked Chameleon
+0x475840 registro n= 635 st=12 usuários=1 | - | Temporal Machine Angel, Chaos Blast, T.G. Gear Zombie, Gjallarhorn
+0x477604 registro n= 189 st= 6 usuários=1 | - | Meklord Emperor Creation, Power Converter, Central Shield, Zero Sprite
+0x477c28 registro n=  20 st=12 usuários=1 | - | Dark Scorpion - Tragedy of Love, Orbital Bombardment, Magna-Slash Dragon, Gravi-Crush Dragon
+0x477d18 registro n=  12 st=12 usuários=1 | - | Twin Vortex, Offering to the Snake Deity, Scrap Twin Dragon, Super Rush Recklessly
+0x477ed4 registro n= 104 st=16 usuários=3 | - | Enemy Controller, Card Shuffle, Kiryu, Second Goblin
+0x478554 registro n= 292 st=12 usuários=2 | - | Playmaker, Zeman the Ape King, Giant Ushi Oni, Sacred Knight's Shield Bearer
+0x479304 registro n=  38 st=16 usuários=2 | - | Fog Castle, Chaos Emperor Dragon - Envoy of the End, Cards for Black Feathers, Spellbook of Life
+0x479564 registro n= 320 st=12 usuários=2 | - | Infinite Machine Ain Soph, Infinite Light Ain Soph Ohr, Dark Summoning Beast, Volcanic Wall
+0x47a464 registro n= 156 st= 4 usuários=1 | - | Chariot Pile, Time Stream, Ojamandala, Horn of Light
+0x47a6d4 lista    n= 134 st= 2 usuários=1 | - | Infinite Prison, Infernity Zero, Slash Draw, Tribute to The Doomed
+0x47a7e0 registro n=  38 st= 4 usuários=1 | - | Endless Loan, Spell Reproduction, Spell Shield Type-8, Wicked-Breaking Flamberge - Baou
+0x47a878 registro n=  19 st= 6 usuários=1 | - | B.E.S. Tetran, Cloudian - Acid Cloud, Cloudian - Cirrostratus, Cloudian - Altus
+0x47a8ec registro n=  20 st= 4 usuários=1 | raça=Spellcaster 16/20 | Hannibal Necromancer, Skilled White Magician, Skilled Dark Magician, Magical Marionette
+0x47a93c lista    n=  34 st= 2 usuários=1 | - | Kunai with Chain, Ominous Fortunetelling, Vampire Lord, Ordeal of a Traveler
+0x47a980 registro n= 212 st= 4 usuários=1 | - | Mooyan Curry, Mooyan Curry, Kunai with Chain, Kunai with Chain
+0x47af00 lista    n= 217 st= 2 usuários=1 | - | Dogking, Moon Dragon Quilla, Instant Neo Space, Ultimate Ancient Gear Golem
+0x47b4a8 registro n= 284 st=16 usuários=1 | - | Meklord Emperor Creation, Ferocious Flora, Dark Tuner Doom Submarine, The Untargeted One
+0x47c668 registro n= 940 st=12 usuários=1 | - | Temporal Machine Priestess, Infinite Machine Ain Soph, Infinite Light Ain Soph Ohr, Empress' Crown
+0x47f278 lista    n=  42 st= 2 usuários=1 | - | Keldo, Hidden Spellbook, Ray of Hope, Salvage
+0x47f2cc registro n=  43 st= 8 usuários=1 | - | Ferocious Flora, Zen Garden, Order to Charge, Order to Smash
+0x47f438 registro n=  12 st= 6 usuários=1 | - | Dimension Equilibrium, Final Penalty, Change of Hero - Reflector Ray, Crystal Pair
+0x47f480 registro n=  41 st= 6 usuários=1 | raça=0 29/35; atrib=0 29/35 | Empress' Crown, Aurora Draw, Convert Ghost, Infinity Force
+0x47f578 registro n=  15 st=12 usuários=1 | - | Malefic Selector, Genex Undine, Assault Revival, Urgent Synthesis
+0x47f62c registro n= 179 st= 8 usuários=1 | - | Unsinkable Titanica, Crystal Skull, Ashoka Pillar, Cabrera Stone
+0x47fbc4 registro n= 188 st= 4 usuários=1 | - | Razion, the Timelord, Camion, the Timelord, Sandaion, the Timelord, The High Priestess' Staff
+0x47ff0c registro n= 269 st= 4 usuários=1 | - | Zero Machine Ain, Infinite Machine Ain Soph, Infinite Light Ain Soph Ohr, Aurora Draw
+0x4804bc lista    n=  22 st= 2 usuários=1 | - | Toy Soldier, Giant Rat, UFO Turtle, Shining Angel
+0x4804e8 lista    n=  33 st= 2 usuários=1 | - | Toy Soldier, Clear Cube, Magical Labyrinth, Bubonic Vermin
+0x480cb0 registro n=  18 st= 6 usuários=1 | - | Shield Recovery, Magic Reflector, Apprentice Magician, Alien Grey
+0x481040 registro n=  43 st= 6 usuários=1 | - | Altar of the Bound Deity, Hannibal Necromancer, Breaker the Magical Warrior, Balloon Lizard
+0x483d18 registro n=   5 st=12 usuários=3 | tipo=0x61 5/5 | Five-Headed Dragon, Elemental HERO Electrum, Super Vehicroid - Stealth Union, Elemental HERO Divine Neos
+0x483d54 registro n= 194 st= 8 usuários=3 | - | Centaur Mina, Cenozoic Fossil Knight - Skullger, Mesozoic Fossil Knight - Skullknight, Satellite Laser Balsam
+0x484660 lista    n=  28 st= 2 usuários=1 | - | Hundred Eyes Dragon, Hundred Eyes Dragon, Scrap Recycler, Atomic Scrap Dragon
+0x484698 lista    n=  38 st= 2 usuários=1 | - | Dark Scorpion - Meanae the Thorn, The Flute of Summoning Kuriboh, Shutendoji, Magical Exemplar
+0x4846e4 lista    n=  13 st= 2 usuários=1 | raça=0 12/12; atrib=0 12/12 | LV Up!, Spiritual Earth Art - Kurogane, Inferno Reckless Summon, Next to be Lost
+0x484700 lista    n=  13 st= 2 usuários=1 | - | Insect Imitation, Metamorphosis, Ninjitsu Art of Transformation, Miracle Jurassic Egg
+0x48471c lista    n=  98 st= 2 usuários=1 | - | Infinite Machine Ain Soph, Infinite Light Ain Soph Ohr, The Material Lord, The Spiritual Lord
+0x4847e0 lista    n=  36 st= 2 usuários=1 | - | Mach Synchron, Pharaoh's Treasure, Night Assailant, King of the Skull Servants
+0x484840 registro n=  33 st=12 usuários=1 | - | Fifth Hope, Arcana Call, Give and Take, Infernity Force
+0x484ac8 lista    n=  47 st= 2 usuários=1 | - | T.G. Metal Skeleton, Tuning Collapse, Destruction Trigger, Dark Matter
+0x484b28 lista    n=  38 st= 2 usuários=1 | - | Unacceptable Result, Chain Destruction, Torrential Tribute, Needle Ceiling
+0x484b74 lista    n=  13 st= 2 usuários=1 | - | Tuning Barrier, Attribute Chameleon, The Regulation of Tribe, A Feint Plan
+0x484b90 lista    n=  14 st= 2 usuários=1 | - | Defender's Mind, Embodiment of Apophis, Frozen Soul, Taunt
+0x484c4c lista    n=  28 st= 2 usuários=1 | - | Mystical Refpanel, Emergency Provisions, Barrel Behind the Door, Trap of Board Eraser
+0x484ee0 lista    n=  10 st= 2 usuários=1 | raça=0 10/10; atrib=0 10/10; tipo=0x82 10/10 | Contract with the Abyss, Earth Chant, End of the World, Machine Angel Ritual
+0x48da78 lista    n= 108 st= 2 usuários=1 | - | Stray Cat, The Material Lord, The Spiritual Lord, Return of the Doomed
+0x48db50 lista    n= 142 st= 2 usuários=1 | - | Synchro Spirits, Malefic Selector, Gathering Wishes, Polymerization
+0x48e3c4 registro n= 141 st= 8 usuários=6 | tipo=0x2021 129/132 | Dark End Dragon, Light End Dragon, Mist Wurm, Queen of Thorns
+0x48e8a0 registro n=  95 st= 4 usuários=1 | - | Playmaker, Indestructible Airship Hindenkraft, Hundred Eyes Dragon, Gate Defender
+0x48ea1c lista    n=  37 st= 2 usuários=1 | - | Arcana Force XII - The Hanged Man, Gathering Wishes, Sinister Serpent, Mushroom Man #2
+0x48ea68 lista    n=  35 st= 2 usuários=1 | - | Tzaphion, the Timelord, Zadion, the Timelord, Camion, the Timelord, Michion, the Timelord
+0x48eab0 lista    n=  98 st= 2 usuários=1 | - | Cyber Raider, Shift, Dragon's Gunfire, Enemy Controller
+0x4b6f10 registro n= 165 st= 8 usuários=2 | tipo=0x800021 149/150 | Antidote Nurse, Playmaker, Tomato King, Sumo King Dog
+0x4b79a4 lista    n=  85 st= 2 usuários=1 | - | Southern Stars, Cocoon of Evolution, Metalmorph, Reinforcements
+0x4b9ca0 registro n=  85 st= 8 usuários=1 | tipo=0x21 71/79 | Razion, the Timelord, Tzaphion, the Timelord, Zadion, the Timelord, Camion, the Timelord
+0x4b9f48 registro n= 324 st=16 usuários=4 | - | Temporal Machine Priestess, T.G. Gear Zombie, Zushin the Sleeping Giant, Cosmos
+0x4bb794 lista    n=  55 st= 2 usuários=1 | tipo=0x21 53/53 | Crystal Skull, Arcana Force XII - The Hanged Man, Arcana Force VIII - The Strength, Cyber Raider
+0x4bb804 lista    n=  58 st= 2 usuários=1 | tipo=0x21 48/51 | Dark Tuner Nightmare Hand, Jester Queen, Guardian Elma, Dark Magician of Chaos
+0x4bb878 lista    n=  24 st= 2 usuários=1 | tipo=0x21 24/24 | Dragon Seeker, Hourglass of Courage, Invitation to a Dark Sleep, Berfomet
+0x4bb8a8 lista    n=  73 st= 2 usuários=1 | - | Elemental HERO Electrum, Chimeratech Overdragon, Mist Wurm, Junk Warrior
+0x4bb93c lista    n=  40 st= 2 usuários=1 | - | T.G. Gear Zombie, Mirror Resonator, Dark Sage, Sacred Phoenix of Nephthys
+0x4bb98c lista    n=  75 st= 2 usuários=1 | - | Playmaker, Hundred Eyes Dragon, The Last Warrior from Another Planet, Dark Magician Knight
+0x4bba24 lista    n=  14 st= 2 usuários=1 | tipo=0x21 13/13 | Swarm of Scarabs, Swarm of Locusts, Guardian Sphinx, Des Lacooda
+0x4bba40 lista    n=  28 st= 2 usuários=1 | tipo=0x21 28/28 | Puppet Master, Gravekeeper's Chief, Teva, Maximum Six
+0x4bba78 lista    n= 211 st= 2 usuários=1 | tipo=0x21 161/199 | Stray Cat, Cat Girl, Tomato in Tomato, Absurd Stealer
+0x4bbc84 lista    n=  42 st= 2 usuários=1 | - | Ice Mirror, Contaminated Earth, Summoner of Illusions, Puppet Master
+0x4bbcd8 lista    n= 105 st= 2 usuários=1 | - | Grand Core, Malefic Divide, Monster Reborn, Twin-Headed Behemoth
+0x4bcacc registro n=   4 st= 2 usuários=1 | atrib=WATER 3/3 | Des Frog, Dupe Frog, Dewloren, Tiger King of the Ice Barrier, Earthbound God Chacu Challhua
+0x4bcad4 registro n=  66 st= 2 usuários=1 | - | Wise Core, Sky Core, Grand Core, Meklord Emperor Wisel 8
+0x4bced0 lista    n=  30 st= 2 usuários=1 | - | Dark Psycho Eye, Brain Control, Mind Control, Change of Heart
+0x4bcf5c lista    n=   1 st= 2 usuários=1 | raça=Dragon 1/1; atrib=LIGHT 1/1; set=0x0 1/1; tipo=0x2000021 1/1 | Judgment Dragon
+0x4bcf60 lista    n=   5 st= 2 usuários=1 | atrib=LIGHT 5/5; set=0x38 5/5; tipo=0x21 4/5 | Lyla, Lightsworn Sorceress, Lumina, Lightsworn Summoner, Gragonith, Lightsworn Dragon, Ehren, Lightsworn Monk
+0x4bcf6c lista    n=   6 st= 2 usuários=1 | atrib=LIGHT 5/6; set=0x38 5/6 | Jain, Lightsworn Paladin, Glorious Illusion, Aurkus, Lightsworn Druid, Shire, Lightsworn Spirit
+0x4bd05c lista    n=   7 st= 2 usuários=1 | raça=Reptile 7/7; set=0xc 6/7; tipo=0x21 6/7 | Alien Grey, Alien Skull, Alien Warrior, Cosmic Horror Gangi'el
+0x4bd370 lista    n=   5 st= 2 usuários=1 | set=0x0 5/5; tipo=0x21 5/5 | Blast Sphere, Kiseitai, Marshmallon, Adhesive Explosive
+0x4bd37c lista    n=  24 st= 2 usuários=1 | - | Castle of Dark Illusions, Slate Warrior, Rigorous Reaver, Summoner of Illusions
+0x4bd3ac lista    n=   3 st= 2 usuários=1 | tipo=0x21 3/3 | Boar Soldier, Nuvia the Wicked, Guardian Sphinx
+0x4bd3b4 lista    n=   2 st= 2 usuários=1 | raça=0 2/2; atrib=0 2/2 | Big Bang Shot, Ninjitsu Art of Super-Transformation
+0x4bd3b8 lista    n=   3 st= 2 usuários=1 | raça=0 3/3; atrib=0 3/3; set=0x0 3/3; tipo=0x20004 3/3 | Hysteric Party, Portable Battery Pack, Widespread Dud
+0x4bd3c0 lista    n=   2 st= 2 usuários=1 | raça=0 2/2; atrib=0 2/2 | Ninjitsu Art of Transformation, Super Solar Nutrient
+0x4bd3c4 lista    n=   1 st= 2 usuários=1 | raça=0 1/1; atrib=0 1/1; set=0x0 1/1; tipo=0x40002 1/1 | Premature Burial
+0x4bd3e8 lista    n=   5 st= 2 usuários=1 | raça=Spellcaster 5/5; set=0x10c0 5/5; tipo=0x21 5/5 | Familiar-Possessed - Aussa, Familiar-Possessed - Eria, Familiar-Possessed - Hiita, Familiar-Possessed - Wynn
+0x4bd3f4 lista    n=   5 st= 2 usuários=1 | set=0x62 5/5; tipo=0x2400021 5/5 | Manga Ryu-Ran, Toon Mermaid, Toon Summoned Skull, Blue-Eyes Toon Dragon
+0x4bd410 lista    n=   1 st= 2 usuários=1 | raça=Pyro 1/1; atrib=FIRE 1/1; set=0x0 1/1; tipo=0x21 1/1 | Gaia Soul the Combustible Collective
+0x4bd414 lista    n=   6 st= 2 usuários=1 | raça=Dragon 4/5; atrib=DARK 5/5; set=0x23 5/5; tipo=0x2000021 5/5 | Malefic Blue-Eyes White Dragon, Malefic Stardust Dragon, Malefic Red-Eyes B. Dragon, Malefic Cyber End Dragon
+0x4bd430 lista    n=  22 st= 2 usuários=1 | - | Majestic Mech - Ohka, Majestic Mech - Goryu, Mist Archfiend, Fog King
+0x4bd45c lista    n=   6 st= 2 usuários=1 | tipo=0x21 6/6 | Majestic Mech - Ohka, Majestic Mech - Goryu, Mist Archfiend, Laval Lancelord
+0x4bd468 lista    n=   3 st= 2 usuários=1 | - | Magical Scientist, Scramble!! Scramble!!, Gladiator Beast Augustus
+0x4bd470 lista    n=   5 st= 2 usuários=1 | raça=0 4/5; atrib=0 4/5; set=0x0 4/5 | Fake Hero, Super Double Summon, Supay, Aquamirror Illusion
+0x4bd47c lista    n=   3 st= 2 usuários=1 | set=0x0 3/3 | Mirage Knight, Flyfang, Skystarray
+0x4bd484 lista    n=   9 st= 2 usuários=1 | - | Dark Matter, Return from the Different Dimension, Emergency Teleport, Hyper Synchron
+0x4bd498 lista    n=   4 st= 2 usuários=1 | tipo=0x21 4/4 | Majestic Mech - Senku, Majestic Mech - Ohka, Majestic Mech - Goryu, Laval Lancelord
+0x4bd4a0 lista    n=   6 st= 2 usuários=1 | - | Revoke Fusion, Fire Ant Ascator, Infected Mail, Orbital 7
+0x4bd4ac lista    n=   5 st= 2 usuários=1 | tipo=0x21 4/5 | Infernal Dragon, Mist Archfiend, Darklord Zerato, Scrap Worm
+0x4bd4b8 lista    n=  43 st= 2 usuários=1 | - | Malefic Divide, Sword of Dragon's Soul, Limiter Removal, Summoner of Illusions
+0x4bd510 lista    n=   1 st= 2 usuários=1 | raça=0 1/1; atrib=0 1/1; set=0x75 1/1; tipo=0x20004 1/1 | Abyss-sphere
+0x4bdaec lista    n=   8 st= 2 usuários=1 | raça=Warrior 8/8; set=0x3008 7/8; tipo=0x61 8/8 | Elemental HERO Dark Neos, Elemental HERO Aqua Neos, Elemental HERO Flare Neos, Elemental HERO Glow Neos
+0x4bdb34 lista    n=   9 st= 2 usuários=1 | set=0x0 8/9; tipo=0x21 9/9 | Blast Sphere, Wall of Illusion, Kiseitai, Ancient Lamp
+0x4bdb50 lista    n=   4 st= 2 usuários=1 | raça=Fairy 4/4; atrib=WATER 4/4; set=0x18 4/4; tipo=0x21 4/4 | Cloudian - Acid Cloud, Cloudian - Cirrostratus, Cloudian - Altus, Cloudian - Turbulence
+0x4bdb58 lista    n=   5 st= 2 usuários=1 | tipo=0x21 4/5 | Electric Virus, Puppet Plant, Marionette Mite, D.D. Crow
+0x4bdb64 lista    n=   4 st= 2 usuários=1 | atrib=WATER 4/4; set=0x0 4/4; tipo=0x21 4/4 | Deepsea Warrior, The Legendary Fisherman, Torpedo Fish, Cannonball Spear Shellfish
+0x4bdb6c lista    n=   6 st= 2 usuários=1 | set=0x0 5/6; tipo=0x21 6/6 | Mystic Lamp, Leghul, Ooguchi, Jinzo #7
+0x4bdb78 lista    n=   4 st= 2 usuários=1 | atrib=DARK 3/3; tipo=0x21 3/3 | Kiteroid, Destiny HERO - Dreadmaster, Allure Queen LV5, Allure Queen LV7
+0x4bdcf4 lista    n=   7 st= 2 usuários=1 | raça=0 6/7; atrib=0 6/7 | Nobleman of Crossout, Nobleman of Extermination, Bottomless Trap Hole, Gandora the Dragon of Destruction
+0x4c29d8 registro n= 535 st= 4 usuários=1 | - | Southern Stars, Playmaker, Dark Wave, Dark Tuner Dark Goddess Witaka
+0x4c3a14 lista    n=   9 st= 2 usuários=1 | - | Alien Telepath, Arcanite Magician, Explosive Magician, Supreme Arcanite Magician
+0x4c3a28 lista    n=  45 st= 2 usuários=1 | - | For our Dreams, Basara, Throwstone Unit, Guardian Ceal
+0x4c3a84 lista    n=   1 st= 2 usuários=1 | raça=0 1/1; atrib=0 1/1; set=0x0 1/1; tipo=0x4 1/1 | Equip Shot
+0x4c3a88 lista    n=   1 st= 2 usuários=1 | raça=Machine 1/1; atrib=LIGHT 1/1; set=0x0 1/1; tipo=0x21 1/1 | Flint Lock
+0x4c3a8c lista    n=   5 st= 2 usuários=1 | raça=0 3/3; atrib=0 3/3; tipo=0x4 3/3 | 38, Synchro Back, Dragon's Rebirth, Aquamirror Cycle
+0x4c3a98 lista    n=   5 st= 2 usuários=1 | - | 12, Beast Burial Ritual, Spark Breaker, Destiny HERO - Dread Servant
+0x4c3aa4 lista    n=  12 st= 2 usuários=1 | - | 11, D.D. Trap Hole, Rai-Jin, Release Restraint Wave
+0x4c3abc lista    n=  17 st= 2 usuários=1 | - | 10, Double Ripple, A Wingbeat of Giant Dragon, Relieve Monster
+0x4c3ae0 lista    n=  63 st= 2 usuários=1 | - | Infinite Machine Ain Soph, Infinite Light Ain Soph Ohr, Dark Sage, Temple of the Kings
+0x4c3b60 lista    n= 314 st= 2 usuários=1 | - | Camion, the Timelord, Gabrion, the Timelord, T.G. Drill Fish, Superficial Peace
+0x4c3dd4 lista    n=   3 st= 2 usuários=1 | - | Chain Destruction, Shadow of Eyes, Elemental HERO Dark Neos
+0x4c3ddc lista    n=  29 st= 2 usuários=1 | - | 7, 8, Blast with Chain, Burning Beast
+0x4c3e18 lista    n= 251 st= 2 usuários=1 | - | 6, Chaos Bloom, Chaos Blast, Unsinkable Titanica
+0x4c4010 lista    n= 150 st= 2 usuários=1 | - | 28, 38, Stray Cat Girl, For our Dreams
+0x4c413c lista    n=   2 st= 2 usuários=1 | raça=Fiend 1/1; atrib=DARK 1/1; set=0x0 1/1; tipo=0x2000021 1/1 | 49, Masked Beast Des Gardius
+0x4c4178 lista    n=   2 st= 2 usuários=1 | raça=0 2/2; atrib=0 2/2 | Heart of the Underdog, Tenacity of the Monarchs
+0x4c417c lista    n=   1 st= 2 usuários=1 | - | Arcana Force VIII - The Strength
+0x4c4180 lista    n=   2 st= 2 usuários=1 | raça=0 2/2; atrib=0 2/2; set=0x0 2/2 | Spatial Collapse, Creature Seizure
+0x4c4184 lista    n=   2 st= 2 usuários=1 | - | Power Tool Dragon, Phoenix Gearfried
+0x4c4188 lista    n=   4 st= 2 usuários=1 | raça=0 3/3; atrib=0 3/3; tipo=0x4 3/3 | Dark Coffin, Pineapple Blast, Cyber Angel - Dakini, Morphtronic Mix-up
+0x4c4198 lista    n=   2 st= 2 usuários=1 | raça=0 1/1; atrib=0 1/1; set=0x0 1/1; tipo=0x2 1/1 | Ante, LV Conversion Lab
+0x4c419c lista    n=  12 st= 2 usuários=1 | - | Confiscation, The Forceful Sentry, Exchange, Amazoness Chain Master
+0x4c41b4 lista    n=   5 st= 2 usuários=1 | - | Earthbound God Cusillu, Hieratic Dragon of Nebthet, Hieratic Dragon of Su, Hieratic Sun Dragon Overlord of Heliopolis
+0x4c41c0 lista    n=  14 st= 2 usuários=1 | - | Helping Robo for Combat, Lighten the Load, Good Goblin Housekeeping, Magical Mallet
+0x4c41dc lista    n=   3 st= 2 usuários=1 | - | Card Trader, Plaguespreader Zombie, Edge Imp Sabres
+0x4c41e4 lista    n=   5 st= 2 usuários=1 | raça=0 5/5; atrib=0 5/5; set=0x0 5/5 | Common Charity, Allure of Darkness, Unicorn Beacon, Summoning Curse
+0x4c41f0 lista    n=   6 st= 2 usuários=1 | - | D.D. Designator, Dark Simorgh, Cards for Black Feathers, Valkyrie of the Nordic Ascendant
+0x4c41fc lista    n=  15 st= 2 usuários=1 | - | Chosen One, Drop Off, Drastic Drop Off, Gadget Hauler
+0x4c421c lista    n=  32 st= 2 usuários=1 | - | Zeman the Ape King, Manticore of Darkness, Light of Judgment, Divine Wrath
+0x4c426c lista    n=  25 st= 2 usuários=1 | - | Vampire Genesis, Familiar-Possessed - Aussa, Familiar-Possessed - Eria, Familiar-Possessed - Hiita
+0x4c42a0 lista    n=   1 st= 2 usuários=1 | raça=Fairy 1/1; atrib=DARK 1/1; set=0x0 1/1; tipo=0x2000021 1/1 | Sophia, Goddess of Rebirth
+0x4c42a4 lista    n=   2 st= 2 usuários=1 | atrib=DARK 2/2; set=0x0 2/2 | Trap Eater, Mother Spider
+0x4c42a8 lista    n=   1 st= 2 usuários=1 | raça=Dragon 1/1; atrib=EARTH 1/1; set=0x0 1/1; tipo=0x2000021 1/1 | Montage Dragon
+0x4c42ac lista    n=   4 st= 2 usuários=1 | - | Izanagi, Koa'ki Meiru Maximus, Monoceros, Rosaria, the Stately Fallen Angel
+0x4c42b4 lista    n=  16 st= 2 usuários=1 | - | The Tricky, Dark Grepher, Hardened Armed Dragon, Quickdraw Synchron
+0x4c42d4 lista    n=  52 st= 2 usuários=1 | - | 28, Zushin the Sleeping Giant, Indestructible Airship Hindenkraft, Unsinkable Titanica
+0x4c9cf4 lista    n=  14 st= 2 usuários=1 | tipo=0x21 12/13 | Injection Fairy Lily, Blackwing - Kalut the Moon Shadow, Fabled Ashenveil, Gem-Merchant
+0x4c9d18 registro n=  72 st= 4 usuários=1 | - | Stray Cat, Armored White Bear, Pinch Hopper, Pyramid Turtle
+0x4ca7e8 lista    n=  38 st= 2 usuários=1 | raça=0 37/37; atrib=0 37/37 | Zen Garden, Robbin' Goblin, Aqua Chorus, Dragon's Rage
+0x4cbf50 lista    n=   9 st= 2 usuários=1 | raça=WingedBeast 5/5; atrib=WIND 5/5; set=0x64 5/5 | Harpie Lady, Harpie Lady Sisters, Cyber Harpie Lady, Harpie Lady 1
+0x4cc778 lista    n=  14 st= 2 usuários=1 | tipo=0x21 13/13 | Amphibian Angel - Frog-Hael, Command Knight, Gearfried the Iron Knight, Emissary of the Oasis
+0x4d832c registro n= 135 st= 8 usuários=1 | - | Kunai with Chain, Cyber Raider, Shift, Dragon's Gunfire

@@ -1,0 +1,338 @@
+## Pot of Greed id 4844
+   tipo0            ['0xf4e50', '0x0', '0xc3190', '0x0', '0x0']
+      >> 0xf4e50 (20 linhas)
+         undefined4 FUN_000f4e50(int param_1)
+         {
+           uint uVar1;
+           int iVar2;
+           int iVar3;
+           uVar1 = (uint)(*(ushort *)(param_1 + 2) ^ *(ushort *)(param_1 + 10));
+           iVar2 = FUN_000f48c4();
+           iVar3 = FUN_0007e220(param_1);
+           if (iVar3 == 0x12da) {
+             uVar1 = 1 - uVar1;
+           }
+           if (iVar2 < 0) {
+             uVar1 = 1 - uVar1;
+             iVar2 = -iVar2;
+           }
+           if (0 < iVar2) {
+             FUN_0007c7a8(uVar1,iVar2);
+           }
+      >> 0xc3190 (10 linhas)
+         void FUN_000c3190(int param_1)
+         {
+           int iVar1;
+           iVar1 = FUN_000f48c4();
+           if (iVar1 == 0) {
+             return;
+           }
+           FUN_0004bd38(*(ushort *)(param_1 + 2) ^ *(ushort *)(param_1 + 10),iVar1);
+           return;
+         }
+## Dark Hole id 4342
+   tipo0            ['0xf1198', '0x98ebc', '0x0', '0x0', '0x0']
+      >> 0xf1198 (7 linhas)
+         undefined4 FUN_000f1198(undefined4 param_1)
+         {
+           undefined4 uVar1;
+           uVar1 = FUN_001a987c();
+           FUN_0006ee4c(param_1,uVar1);
+           return 0;
+         }
+      >> 0x98ebc (170 linhas)
+         uint FUN_00098ebc(ushort *param_1,uint param_2,uint param_3)
+         {
+           ushort uVar1;
+           int iVar2;
+           uint uVar3;
+           iVar2 = FUN_00086940();
+           if (iVar2 == 0) {
+             return 0;
+           }
+           uVar1 = *param_1;
+           if (uVar1 == 0x1bfc) {
+             iVar2 = FUN_0000d238(param_2,param_3,param_1[1],param_1[2]);
+             if (iVar2 == 8) {
+               return 1;
+             }
+             iVar2 = FUN_0016f934(param_1,param_2,param_3);
+             if (iVar2 != 0) {
+               return 1;
+## Monster Reborn id 4842
+   tipo0            ['0x1069fc', '0x0', '0xc7d40', '0x0', '0x1719b8']
+      >> 0x1069fc (9 linhas)
+         undefined4 FUN_001069fc(short *param_1)
+         {
+           int iVar1;
+           if ((*param_1 == 0x12ea) && (iVar1 = FUN_00028310(0x12fb), 0 < iVar1)) {
+             return 0;
+           }
+           FUN_000f10bc(param_1);
+           return 0;
+         }
+      >> 0xc7d40 (10 linhas)
+         undefined4 FUN_000c7d40(short *param_1,undefined4 param_2)
+         {
+           undefined4 uVar1;
+           int iVar2;
+           if ((*param_1 == 0x12ea) && (iVar2 = FUN_00028310(0x12fb), 0 < iVar2)) {
+             return 0;
+           }
+           uVar1 = FUN_000c2ff8(param_1,param_2);
+           return uVar1;
+         }
+      >> 0x1719b8 (69 linhas)
+         undefined4 FUN_001719b8(ushort *param_1)
+         {
+           ushort uVar1;
+           ushort uVar2;
+           undefined4 uVar3;
+           int iVar4;
+           uint *puVar5;
+           int *piVar6;
+           uint uVar7;
+           uint uVar8;
+           uVar2 = param_1[1] ^ param_1[5];
+           uVar3 = FUN_00170050();
+           if (DAT_00556f4c == 1) {
+             FUN_001b8354(uVar2,6,*param_1);
+             DAT_00556f4c = DAT_00556f4c + 1;
+             return 0;
+           }
+           if (DAT_00556f4c == 2) {
+## Sangan id 4054
+   tipo2            ['0xf920c', '0x0', '0x0', '0x0', '0x0']
+      >> 0xf920c (99 linhas)
+         undefined4 FUN_000f920c(ushort *param_1)
+         {
+           ushort uVar1;
+           char extraout_var;
+           undefined4 uVar2;
+           int iVar3;
+           uint uVar4;
+           uint uVar5;
+           uVar5 = (uint)param_1[1];
+           uVar1 = *param_1;
+           if (uVar1 == 0x2732) goto joined_r0x000f93c4;
+           if (uVar1 < 0x2733) {
+             if (uVar1 != 0x1f77) {
+               if (0x1f77 < uVar1) {
+                 if (uVar1 == 0x2049) goto joined_r0x000f93c4;
+                 if (0x2049 < uVar1) {
+                   if (uVar1 == 0x220c) {
+                     uVar4 = (uint)param_1[2];
+## Dian Keto the Cure Master id 4348
+   tipo0            ['0xf4410', '0x0', '0x0', '0x0', '0x0']
+      >> 0xf4410 (30 linhas)
+         undefined4 FUN_000f4410(int param_1)
+         {
+           int iVar1;
+           uint uVar2;
+           int aiStack_20 [4];
+           FUN_000f1ae4(param_1,aiStack_20);
+           FUN_0007b4ec();
+           uVar2 = (uint)*(ushort *)(param_1 + 2);
+           if (aiStack_20[1 - uVar2] < 0) {
+             FUN_00077714(param_1,1 - uVar2,-aiStack_20[1 - uVar2]);
+             uVar2 = (uint)*(ushort *)(param_1 + 2);
+             iVar1 = aiStack_20[uVar2];
+           }
+           else {
+             iVar1 = aiStack_20[uVar2];
+           }
+           if (iVar1 < 0) {
+             FUN_00077714(param_1,uVar2,-iVar1);
+## Hinotama id 4350
+   tipo0            ['0xf4410', '0x0', '0x0', '0x0', '0x0']
+## Axe of Despair id 4310
+   tipo2            ['0x1019ac', '0x88d8c', '0x0', '0xa933c', '0x0']
+      >> 0x1019ac (1 linhas)
+         (?)
+      >> 0x88d8c (1 linhas)
+         (?)
+      >> 0xa933c (96 linhas)
+         int FUN_000a933c(ushort *param_1,undefined4 param_2)
+         {
+           int iVar1;
+           int iVar2;
+           ushort uVar3;
+           ushort uVar4;
+           iVar1 = FUN_004dabb0(*param_1,&DAT_00478554,0x124,0xc);
+           if (DAT_00556f48 == 0) {
+             if (iVar1 != 0) {
+               if (*(code **)(iVar1 + 4) == FUN_00000000) {
+                 uVar3 = *param_1;
+                 goto LAB_000a93f8;
+               }
+               iVar2 = (**(code **)(iVar1 + 4))(param_1,param_2);
+               if (iVar2 != 0) {
+                 uVar3 = *param_1;
+                 goto LAB_000a93f8;
+               }
+## Foolish Burial id 5236
+   tipo0            ['0xfd7c8', '0x0', '0xc3c7c', '0x0', '0x0']
+      >> 0xfd7c8 (285 linhas)
+         /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+         undefined4 FUN_000fd7c8(ushort *param_1,undefined4 param_2)
+         {
+           uint uVar1;
+           ushort uVar2;
+           bool bVar3;
+           ushort uVar4;
+           uint *puVar5;
+           int *piVar6;
+           int iVar7;
+           uint uVar8;
+           undefined4 *puVar9;
+           undefined4 uVar10;
+           uint uVar11;
+           uVar4 = *param_1;
+           switch(DAT_00556f3c) {
+           case 100:
+             iVar7 = FUN_0004b1c8(param_1[1]);
+      >> 0xc3c7c (37 linhas)
+         undefined4 FUN_000c3c7c(ushort *param_1)
+         {
+           ushort uVar1;
+           ushort uVar2;
+           int iVar3;
+           undefined4 uVar4;
+           int iVar5;
+           uVar2 = param_1[1] ^ param_1[5];
+           iVar3 = FUN_0004b1c8(uVar2);
+           if (iVar3 == 0) {
+             return 0;
+           }
+           uVar1 = *param_1;
+           if (uVar1 == 0x22c3) {
+         LAB_000c3d2c:
+             iVar3 = 2;
+         LAB_000c3d30:
+             uVar4 = FUN_00170050(param_1);
+## Book of Moon id 5432
+   tipo0            ['0x113394', '0x8e010', '0xccd2c', '0x0', '0x16ffd8']
+      >> 0x113394 (39 linhas)
+         /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+         undefined4 FUN_00113394(short *param_1)
+         {
+           uint uVar1;
+           int iVar2;
+           uint uVar3;
+           short sVar4;
+           uint uVar5;
+           iVar2 = FUN_0016f790(param_1,0,0);
+           if (iVar2 != 0) {
+             uVar3 = FUN_0016f5e0(param_1,0);
+             uVar1 = (uVar3 & 0xffff) >> 8;
+             uVar5 = uVar3 & 0xff;
+             iVar2 = FUN_001a9544(param_1,uVar5,uVar1);
+             if (iVar2 != 0) {
+               if ((*param_1 == 0x1694) &&
+                  (((&DAT_00557bd4)[(uVar3 & 1) * 0x362 + uVar1 * 6] & 0x3fff) == 0x1694)) {
+                 iVar2 = FUN_00010c1c(uVar5,uVar1,0x1694);
+      >> 0x8e010 (1 linhas)
+         (?)
+      >> 0xccd2c (6 linhas)
+         bool FUN_000ccd2c(int param_1)
+         {
+           int iVar1;
+           iVar1 = FUN_0004883c(*(undefined2 *)(param_1 + 2));
+           return iVar1 != 0;
+         }
+      >> 0x16ffd8 (1 linhas)
+         (?)
+## Mystical Space Typhoon id 4909
+   tipo0            ['0xf10c8', '0x8e448', '0x0', '0x0', '0x170028']
+      >> 0xf10c8 (5 linhas)
+         undefined4 FUN_000f10c8(void)
+         {
+           FUN_000f0b40();
+           return 0;
+         }
+      >> 0x8e448 (1 linhas)
+         (?)
+      >> 0x170028 (66 linhas)
+         /* WARNING: Removing unreachable block (ram,0x0016fd80) */
+         /* WARNING: Removing unreachable block (ram,0x0016fe98) */
+         /* WARNING: Removing unreachable block (ram,0x0016fea8) */
+         /* WARNING: Removing unreachable block (ram,0x0016feb4) */
+         /* WARNING: Removing unreachable block (ram,0x0016fec0) */
+         /* WARNING: Removing unreachable block (ram,0x0016ff8c) */
+         /* WARNING: Removing unreachable block (ram,0x0016ffa4) */
+         /* WARNING: Removing unreachable block (ram,0x0016ff94) */
+         /* WARNING: Removing unreachable block (ram,0x0016ff9c) */
+         /* WARNING: Removing unreachable block (ram,0x0016fec8) */
+         /* WARNING: Removing unreachable block (ram,0x0016fed4) */
+         /* WARNING: Removing unreachable block (ram,0x0016ff40) */
+         /* WARNING: Removing unreachable block (ram,0x0016ff48) */
+         /* WARNING: Removing unreachable block (ram,0x0016fef8) */
+         /* WARNING: Removing unreachable block (ram,0x0016ff00) */
+         /* WARNING: Removing unreachable block (ram,0x0016ff08) */
+         /* WARNING: Removing unreachable block (ram,0x0016ff0c) */
+         /* WARNING: Removing unreachable block (ram,0x0016ff50) */
+## Reinforcement of the Army id 5328
+   tipo0            ['0xf920c', '0x0', '0xc34b0', '0x0', '0x0']
+      >> 0xc34b0 (57 linhas)
+         undefined4 FUN_000c34b0(ushort *param_1)
+         {
+           ushort uVar1;
+           ushort uVar2;
+           int iVar3;
+           undefined4 uVar4;
+           int iVar5;
+           uVar2 = param_1[1] ^ param_1[5];
+           iVar3 = FUN_0004bbe0(uVar2);
+           if (iVar3 == 0) {
+             return 0;
+           }
+           uVar1 = *param_1;
+           if (uVar1 != 0x2410) {
+             if (uVar1 < 0x2411) {
+               if (uVar1 != 0x1fc9) {
+                 if (uVar1 != 0x2049) {
+                   iVar3 = 2;
+## Graceful Charity id 4812
+   tipo0            ['0x1056b8', '0x0', '0xc3190', '0x0', '0x0']
+      >> 0x1056b8 (1 linhas)
+         (?)
+## Upstart Goblin id 4895
+   tipo0            ['0x108280', '0x0', '0xc3190', '0x0', '0x0']
+      >> 0x108280 (9 linhas)
+         undefined4 FUN_00108280(int param_1)
+         {
+           int iVar1;
+           iVar1 = FUN_0007c7a8(*(undefined2 *)(param_1 + 2),1);
+           if (0 < iVar1) {
+             FUN_000775c4(param_1,1 - (uint)*(ushort *)(param_1 + 2),1000);
+           }
+           return 0;
+         }
+## Call of the Haunted id 4989
+   tipo0            ['0xf7500', '0x0', '0xc2ff8', '0x0', '0x1719b8']
+      >> 0xf7500 (1 linhas)
+         (?)
+      >> 0xc2ff8 (9 linhas)
+         undefined4 FUN_000c2ff8(undefined4 param_1,undefined4 param_2)
+         {
+           int iVar1;
+           iVar1 = FUN_000c265c();
+           if ((iVar1 != 0) && (iVar1 = FUN_000c2e2c(param_1,param_2), iVar1 != 0)) {
+             return 1;
+           }
+           return 0;
+         }
+## Bottomless Trap Hole id 5400
+   tipo0            ['0x1149e0', '0x93674', '0x0', '0x0', '0x175b20']
+      >> 0x1149e0 (7 linhas)
+         undefined4 FUN_001149e0(undefined4 param_1)
+         {
+           undefined4 uVar1;
+           uVar1 = FUN_001a987c();
+           FUN_0006f20c(param_1,uVar1,2);
+           return 0;
+         }
+      >> 0x93674 (1 linhas)
+         (?)
+      >> 0x175b20 (1 linhas)
+         (?)
